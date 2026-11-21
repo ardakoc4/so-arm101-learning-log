@@ -9,12 +9,12 @@
 - LeRobot from source (`~/robotics/lerobot`): `uv pip install -e ".[training,pusht]"`
 
 ### Verification
-- [ ] `torch.cuda.is_available()` → True
+- [x] `torch.cuda.is_available()` → True
 - [ ] LeRobot imports
 
 ### SO-101 sim environment
-- `lerobot/so101-tabletop-mujoco`: TBD
-- Chosen option: TBD
+- `lerobot/so101-tabletop-mujoco`: exists on HF (also -isaac and -mjwarp variants)
+-  Chosen option: lerobot/so101-tabletop-mujoco (no fallback needed)
 
 ### Gotchas
 - uv's Python downloads are set to manual → `uv python install 3.12` first.
