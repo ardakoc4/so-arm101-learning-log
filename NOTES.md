@@ -9,8 +9,8 @@
 - LeRobot from source (`~/robotics/lerobot`): `uv pip install -e ".[training,pusht]"`
 
 ### Verification
-- [x] `torch.cuda.is_available()` → True
-- [ ] LeRobot imports
+- [x]`torch.cuda.is_available()` → True
+- [x] LeRobot imports (v0.7.1, PushT env OK)
 
 ### SO-101 sim environment
 - `lerobot/so101-tabletop-mujoco`: exists on HF (also -isaac and -mjwarp variants)
